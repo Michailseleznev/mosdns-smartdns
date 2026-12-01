@@ -1,4 +1,8 @@
-# mosdns
+# MihMih Smart DNS
+
+[Установка одной командой](deploy/smartdns/README.md) для Debian и Ubuntu с MosDNS, выборочной маршрутизацией HTTPS, DoH и DoT.
+
+## mosdns
 
 功能概述、配置方式、教程等，详见: [wiki](https://irine-sistiana.gitbook.io/mosdns-wiki/)
 
